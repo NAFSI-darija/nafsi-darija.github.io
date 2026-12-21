@@ -3,128 +3,105 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>نفسي – موسوعة علم النفس</title>
-<meta name="description" content="موسوعة عربية مبسطة فعلم النفس: فروعو، مدارسو، مواضيعو وأبحاثو.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<title>كيف تنقذ نفسك من نفسك | مصطلحات علم النفس</title>
+<meta name="description" content="موسوعة عربية مبسطة فعلم النفس: فروعو، مواضيعو ومصطلحاتو.">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f2f4f8;--surface:#fff;--ink:#14213d;--muted:#55607a;--line:#d5dbe6;--accent:#7a3e7e;--accent-soft:#ecdcef;--sage:#cfe3d4}
-@media (prefers-color-scheme:dark){:root{--bg:#10162a;--surface:#182040;--ink:#eef1f8;--muted:#a3adc7;--line:#2c3760;--accent:#d9a3dd;--accent-soft:#3a2a4a;--sage:#25402f}}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:Tajawal,"Segoe UI",Tahoma,sans-serif;line-height:1.8;font-size:18px}
-a{color:inherit}
-:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
-.wrap{max-width:960px;margin:0 auto;padding:0 20px}
-header.top{display:flex;justify-content:space-between;align-items:center;padding:18px 0;border-bottom:1px solid var(--line)}
-.logo{font-family:Amiri,serif;font-size:30px;font-weight:700;text-decoration:none}
-nav a{margin-inline-start:20px;text-decoration:none;color:var(--muted)}
-nav a:hover{color:var(--accent)}
-.hero{padding:64px 0 40px}
-.hero h1{font-family:Amiri,serif;font-size:clamp(38px,7vw,68px);line-height:1.25;margin:0 0 16px;max-width:15em}
-.hero p{color:var(--muted);max-width:34em;margin:0 0 28px}
-.search{display:flex;gap:0;max-width:560px;border:2px solid var(--ink);background:var(--surface)}
-.search input{flex:1;border:0;padding:14px 16px;font:inherit;background:transparent;color:inherit;min-width:0}
-.search input:focus-visible{outline:none}
-.search:focus-within{border-color:var(--accent)}
-.search span{padding:14px 18px;background:var(--ink);color:var(--bg)}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
-.chips button{font:inherit;font-size:15px;padding:4px 14px;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:99px;cursor:pointer}
-.chips button:hover,.chips button[aria-pressed=true]{background:var(--accent);color:var(--bg);border-color:var(--accent)}
-h2{font-family:Amiri,serif;font-size:36px;margin:56px 0 8px}
-.sub{color:var(--muted);margin:0 0 20px}
-.index{border-top:2px solid var(--ink)}
-details{border-bottom:1px solid var(--line)}
-summary{list-style:none;cursor:pointer;padding:16px 4px;display:flex;justify-content:space-between;align-items:baseline;gap:16px}
-summary::-webkit-details-marker{display:none}
-summary b{font-family:Amiri,serif;font-size:26px}
-summary small{color:var(--muted);font-size:15px;white-space:nowrap}
-details[open] summary b{color:var(--accent)}
-.body{padding:0 4px 20px;max-width:40em}
-.body ul{margin:8px 0 0;padding-inline-start:20px;color:var(--muted)}
-.empty{padding:24px 4px;color:var(--muted)}
-.posts{display:grid;gap:0;border-top:2px solid var(--ink)}
-.post{padding:18px 4px;border-bottom:1px solid var(--line);display:grid;grid-template-columns:1fr auto;gap:4px 16px}
-.post h3{margin:0;font-size:20px}
-.post time,.post .tag{color:var(--muted);font-size:15px}
-.note{background:var(--sage);padding:20px 24px;margin-top:56px}
-.note p{margin:0}
-footer{margin-top:64px;padding:28px 0 40px;border-top:1px solid var(--line);color:var(--muted);font-size:15px}
-@media (max-width:560px){nav{display:none}summary small{display:none}}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+:root{color-scheme:light;--bg:#f2f4f8;--card:#fff;--ink:#14213d;--muted:#55607a;--line:#d5dbe6;--acc:#7a3e7e;--sage:#cfe3d4}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#10162a;--card:#182040;--ink:#eef1f8;--muted:#a3adc7;--line:#2c3760;--acc:#d9a3dd;--sage:#25402f}}
+body{max-width:900px;margin:auto;padding:0 20px 40px;background:var(--bg);color:var(--ink);font:18px/1.8 Tajawal,Tahoma,sans-serif}
+h1,h2,summary b,.logo{font-family:Amiri,serif}
+h1{font-size:clamp(34px,7vw,60px);line-height:1.3}
+h2{font-size:34px;margin:48px 0 8px;border-bottom:2px solid var(--ink)}
+.logo{font-size:30px}
+nav a{margin-inline-end:16px;color:var(--acc)}
+input{width:100%;box-sizing:border-box;padding:14px;font:inherit;border:2px solid var(--ink);background:var(--card);color:var(--ink)}
+details{border-bottom:1px solid var(--line);padding:12px 0}
+summary{cursor:pointer}
+summary b{font-size:24px}
+article{border-bottom:1px solid var(--line);padding:8px 0}
+article h3{margin:0;font-size:20px;color:var(--acc)}
+article p{margin:0}
+.muted{color:var(--muted)}
+.note{background:var(--sage);padding:16px 20px;margin-top:40px}
 </style>
 </head>
 <body>
-<div class="wrap">
-<header class="top">
-  <a class="logo" href="#">نفسي</a>
-  <nav><a href="#fihris">الفهرس</a><a href="#maqalat">المقالات</a><a href="#hawl">حول الموقع</a></nav>
-</header>
+<p class="logo">نفسي</p>
+<nav><a href="#fihris">الفهرس</a><a href="#qamous">القاموس</a><a href="#maqalat">المقالات</a><a href="#hawl">حول الموقع</a></nav>
+<h1>كيف تنقذ نفسك من نفسك</h1>
+<p class="muted">من الذاكرة والنوم حتى الشخصية والعلاقات: دليل منظم كيشرح فروع علم النفس ومفاهيمو الأساسية.</p>
+<input id="q" type="search" placeholder="قلب على موضوع ولا مصطلح..." aria-label="بحث">
 
-<section class="hero">
-  <h1>علم النفس كامل، بلغة كنفهموها.</h1>
-  <p>من الذاكرة والنوم حتى الشخصية والعلاقات: دليل منظم كيشرح فروع علم النفس ومفاهيمو الأساسية.</p>
-  <label class="search">
-    <input id="q" type="search" placeholder="قلب على موضوع: القلق، الذاكرة، الطفولة..." aria-label="بحث فالمواضيع">
-    <span aria-hidden="true">بحث</span>
-  </label>
-  <div class="chips" id="chips" role="group" aria-label="تصفية حسب الاهتمام"></div>
-</section>
+<h2 id="fihris">فهرس علم النفس</h2>
+<div id="index"></div>
 
-<section id="fihris">
-  <h2>فهرس علم النفس</h2>
-  <p class="sub">كل فرع فيه شرح قصير ومواضيع كنكملو بها المقالات.</p>
-  <div class="index" id="index"></div>
-  <p class="empty" id="empty" hidden>ما لقينا حتى موضوع بهاد الكلمة. جرب كلمة أخرى ولا مسح البحث.</p>
-</section>
+<h2 id="qamous">قاموس المصطلحات</h2>
+<div id="terms"></div>
 
-<section id="maqalat">
-  <h2>آخر المقالات</h2>
-  <p class="sub">هادو أمثلة. بدلهم بالمقالات ديالك.</p>
-  <div class="posts">
-    <article class="post"><h3>كيفاش كتخدم الذاكرة؟</h3><time>مثال – 20 دجنبر 2026</time><span class="tag">علم النفس المعرفي</span></article>
-    <article class="post"><h3>الفرق بين القلق العادي والقلق المرضي</h3><time>مثال – 20 دجنبر 2026</time><span class="tag">الصحة النفسية</span></article>
-    <article class="post"><h3>مراحل نمو الطفل عند بياجي</h3><time>مثال – 20 دجنبر 2026</time><span class="tag">علم نفس النمو</span></article>
-  </div>
-</section>
+<h2 id="maqalat">آخر المقالات</h2>
+<p class="muted">هادو أمثلة. بدلهم بالمقالات ديالك.</p>
+<article><h3>كيفاش كتخدم الذاكرة؟</h3><p class="muted">علم النفس المعرفي</p></article>
+<article><h3>الفرق بين القلق العادي والقلق المرضي</h3><p class="muted">الصحة النفسية</p></article>
+<article><h3>مراحل نمو الطفل عند بياجي</h3><p class="muted">علم نفس النمو</p></article>
 
-<section id="hawl">
-  <h2>حول الموقع</h2>
-  <p class="body" style="padding:0;max-width:40em">موقع تعليمي كيجمع مواضيع علم النفس فمكان واحد. بدل هاد النص بتعريف بصاحب الموقع وهدفو.</p>
-  <div class="note"><p><strong>تنبيه:</strong> المحتوى هنا تعليمي وتثقيفي، ما كيعوضش استشارة أخصائي نفسي ولا طبيب. إلا كنتي كتعاني من شي معاناة نفسية، تواصل مع مختص.</p></div>
-</section>
-
-<footer>© <span id="y"></span> نفسي. كل الحقوق محفوظة.</footer>
-</div>
+<h2 id="hawl">حول الموقع</h2>
+<p>موقع تعليمي كيجمع مواضيع علم النفس فمكان واحد.</p>
+<p class="note"><strong>تنبيه:</strong> المحتوى هنا تعليمي، ما كيعوضش استشارة أخصائي نفسي ولا طبيب. إلا كنتي كتعاني، تواصل مع مختص.</p>
+<p class="muted">© 2026 نفسي. كل الحقوق محفوظة.</p>
 
 <script>
-// عدّل هاد اللائحة باش تزيد ولا تبدل الفروع والمواضيع
-const FIELDS=[
-{t:"علم النفس العام",d:"الأسس والمفاهيم اللي كتجمع كل الفروع.",s:["تاريخ علم النفس","المدارس الكبرى","السلوك والعقل"],c:"أساسيات"},
-{t:"علم نفس النمو",d:"كيفاش كيتغير الإنسان من الطفولة حتى الشيخوخة.",s:["نمو الطفل","المراهقة","الشيخوخة","نظريات بياجي وإريكسون"],c:"أساسيات"},
-{t:"علم النفس المعرفي",d:"التفكير، الذاكرة، الانتباه والتعلم.",s:["الذاكرة","الانتباه","حل المشكلات","اتخاذ القرار"],c:"العقل"},
-{t:"علم الأعصاب السلوكي",d:"علاقة الدماغ بالسلوك والمشاعر.",s:["الدماغ والهرمونات","النوم والأحلام","التوتر والجسم"],c:"العقل"},
-{t:"علم النفس الاجتماعي",d:"كيفاش كيأثر فينا الآخرون والمجتمع.",s:["الانتماء والجماعة","الأحكام المسبقة","الإقناع","الطاعة"],c:"العلاقات"},
-{t:"علم النفس الإكلينيكي",d:"فهم الاضطرابات النفسية وطرق تقييمها ومساعدتها.",s:["القلق","الاكتئاب","الصدمة","التقييم والتشخيص"],c:"الصحة النفسية"},
-{t:"العلاج النفسي",d:"المقاربات المختلفة للعلاج وكيفاش كتخدم.",s:["العلاج المعرفي السلوكي","التحليل النفسي","العلاج الأسري"],c:"الصحة النفسية"},
-{t:"علم نفس الشخصية",d:"شنو كيميزنا على بعضنا وكيفاش كنقيسو الشخصية.",s:["السمات الخمس الكبرى","نظريات الشخصية","الاختبارات"],c:"أساسيات"},
-{t:"علم النفس التربوي",d:"التعلم والتعليم والتحفيز فالمدرسة.",s:["أساليب التعلم","التحفيز","صعوبات التعلم"],c:"العلاقات"},
-{t:"علم النفس الصناعي والتنظيمي",d:"السلوك فالعمل: القيادة، الضغط، الفريق.",s:["الاحتراق الوظيفي","القيادة","التوظيف"],c:"العلاقات"},
-{t:"علم نفس الطفل والأسرة",d:"التربية والعلاقات داخل الأسرة.",s:["أساليب التربية","التعلق","الطلاق وأثرو"],c:"العلاقات"},
-{t:"مناهج البحث والإحصاء",d:"كيفاش كيتبنى علم النفس بالدليل العلمي.",s:["التجربة والملاحظة","الاستبيانات","قراءة الدراسات"],c:"أساسيات"}
-];
-const idx=document.getElementById('index'),q=document.getElementById('q'),chips=document.getElementById('chips'),empty=document.getElementById('empty');
-const cats=["الكل",...new Set(FIELDS.map(f=>f.c))];
-let cat="الكل";
-cats.forEach(c=>{const b=document.createElement('button');b.type='button';b.textContent=c;b.setAttribute('aria-pressed',c===cat);b.onclick=()=>{cat=c;[...chips.children].forEach(x=>x.setAttribute('aria-pressed',x===b));render()};chips.appendChild(b)});
-function render(){
-  const k=q.value.trim();
-  const list=FIELDS.filter(f=>(cat==="الكل"||f.c===cat)&&(!k||(f.t+f.d+f.s.join(' ')).includes(k)));
-  idx.innerHTML=list.map(f=>`<details${k?' open':''}><summary><b>${f.t}</b><small>${f.s.length} مواضيع</small></summary><div class="body"><p>${f.d}</p><ul>${f.s.map(x=>`<li>${x}</li>`).join('')}</ul></div></details>`).join('');
-  empty.hidden=list.length>0;
+// الفروع: السمية | الشرح | المواضيع
+const FIELDS = `
+علم النفس العام|هو المدخل لعلم النفس. كيشرح كيفاش تحول من أسئلة فلسفية لعلم كيعتمد على التجربة، وكيعرف بالمدارس الكبرى بحال السلوكية والتحليل النفسي والمعرفية والإنسانية.|تاريخ علم النفس، المدارس الكبرى، السلوك والعقل
+علم نفس النمو|كيدرس التغيرات ف الجسم والتفكير والمشاعر والعلاقات على طول العمر. كيحاول يفهم شنو كيجي من الوراثة وشنو كيجي من البيئة، وكل مرحلة شنو التحديات ديالها.|نمو الطفل، المراهقة، الشيخوخة، نظريات بياجي وإريكسون
+علم النفس المعرفي|كيدرس العمليات الذهنية: كيفاش كنستقبلو المعلومة، كنخزنوها ونستعملوها. النتائج ديالو كتفيد ف طرق المراجعة وتصميم الأدوات وفهم الأخطاء ف القرار.|الذاكرة، الانتباه، حل المشكلات، اتخاذ القرار
+علم الأعصاب السلوكي|كيربط بين الدماغ والسلوك. كيدرس دور الخلايا العصبية والهرمونات ف المزاج والنوم والذاكرة، وكيفاش التوتر المستمر كيأثر على الجسم.|الدماغ والهرمونات، النوم والأحلام، التوتر والجسم
+علم النفس الاجتماعي|كيدرس كيفاش الأفكار والمشاعر والتصرفات ديالنا كتتبدل بوجود الناس، واقعي أو متخيل. بحال الضغط ديال الجماعة، وكيفاش كتتكون الأحكام المسبقة.|الانتماء والجماعة، الأحكام المسبقة، الإقناع، الطاعة
+علم النفس الإكلينيكي|كيهتم بفهم المعاناة النفسية وتقييمها بالمقابلة والملاحظة والاختبارات، ومن بعد كيتحط برنامج مساعدة يناسب كل شخص. التشخيص خدمة المختص.|القلق، الاكتئاب، الصدمة، التقييم والتشخيص
+العلاج النفسي|مساعدة منظمة عن طريق الحوار والتمارين. كاينين مقاربات مختلفة، والعلاقة المبنية على الثقة بين المعالج والشخص من أهم أسباب النجاح.|العلاج المعرفي السلوكي، التحليل النفسي، العلاج الأسري
+علم نفس الشخصية|كيدرس الفروق بين الناس. نموذج السمات الخمس كيهضر على الانفتاح، والضمير الحي، والانبساط، والمقبولية، والعصابية. الاختبارات العلمية كتعطي مؤشرات ماشي أحكام نهائية.|السمات الخمس الكبرى، نظريات الشخصية، الاختبارات
+علم النفس التربوي|كيدرس كيفاش كيتعلم التلميذ وشنو كيحفزو. من النصائح المدعومة: المراجعة على فترات، واختبار الراس بلا ما تشوف الدرس.|أساليب التعلم، التحفيز، صعوبات التعلم
+علم النفس الصناعي والتنظيمي|كيطبق علم النفس ف الخدمة: اختيار الموظفين، التكوين، القيادة، والوقاية من الاحتراق المهني باش تكون بيئة العمل صحية.|الاحتراق الوظيفي، القيادة، التوظيف
+علم نفس الطفل والأسرة|كيدرس كيفاش العلاقات ف الدار كتأثر على الطفل. التربية اللي فيها الحنان مع قواعد واضحة كتعطي غالبا نتائج مزيانة.|أساليب التربية، التعلق، الطلاق وأثرو
+مناهج البحث والإحصاء|كيعلم كيفاش نتأكدو من المعلومة: التجربة، الملاحظة، الاستبيان. ومن أهم الدروس أن الارتباط بين جوج حوايج ما كيعنيش أن وحدة سبب ف الأخرى.|التجربة والملاحظة، الاستبيانات، قراءة الدراسات
+`;
+// زيد كل مصطلح ف سطر جديد: المصطلح|التعريف
+// المصطلح|التعريف|العلاج (اختياري)
+const TERMS = `
+الإدراك|هو الطريقة باش الدماغ كينظم ويفسر المعلومات اللي كتجي من الحواس. ما كنشوفوش الواقع بحال الكاميرا: الخبرة والتوقعات والحالة النفسية كتأثر على اللي كنفهمو.
+الانتباه|هو تركيز الذهن على معلومة وتجاهل معلومات أخرى. القدرة ديالو محدودة، وداكشي علاش تعدد المهام كيضعف الأداء.
+الذاكرة|هي القدرة على ترميز المعلومات وتخزينها واسترجاعها. كاينة ذاكرة قصيرة المدى وذاكرة طويلة المدى، والنوم والمراجعة كيعاونو على التثبيت.
+التعلم|هو تغير دائم نسبيا ف السلوك أو المعرفة بسبب التجربة. كيوقع بالممارسة، وبالملاحظة وتقليد الآخرين.
+الدافعية|هي القوة اللي كتحرك السلوك نحو هدف وكتخليه يستمر. تقدر تكون داخلية بحال المتعة، أو خارجية بحال المكافأة.
+الانفعال|هو استجابة فيها إحساس، وتغيرات ف الجسم، وسلوك. بحال الخوف: القلب كيضرب بالزربة والإنسان كيبغي يهرب.
+الشخصية|هي أنماط ثابتة نسبيا ف التفكير والإحساس والتصرف كتميز كل واحد. كتتأثر بالوراثة والبيئة.
+القلق|توتر وخوف من خطر متوقع. عادي ف مواقف بحال الامتحان، ولكن كيولي مشكل ملي يكون قوي ومستمر وكيعطل الحياة.|العلاج المعرفي السلوكي من أكثر الطرق المدعومة بالدراسات. الرياضة والنوم والتنفس البطيء كيعاونو. الطبيب النفسي يقدر يوصف دوا إلا لزم. خطوات تعاونك: كتب شنو كيقلقك، سول راسك واش الفكرة واقعية، نقص من القهوة، وما تهربش ديما من المواقف. إلا دام أسابيع وعطل حياتك، شوف أخصائي.
+الاكتئاب|اضطراب فيه حزن مستمر أو فقدان المتعة، مع أعراض بحال تغير النوم والشهية والتعب. ماشي ضعف ف الشخصية.|كيتعالج بالعلاج النفسي، وأحيانا بالدوا تحت إشراف طبيب. مهم تشوف مختص ودعم العائلة. إلا كانت أفكار إيذاء النفس، سير دغيا للمستعجلات. حاول تحافظ على روتين بسيط: وقت نوم ثابت، خروج قصير، وتواصل مع شخص كتثق فيه. ما تحبسش الدوا بلا ما تستشر الطبيب، والتحسن كياخد وقت.
+التوتر|استجابة الجسم والعقل لضغط أو تحدي. شوية منو كيحفز، ولكن ملي يطول كيأثر على الصحة والنوم والتركيز.|تنظيم الوقت، الرياضة، النوم الكافي، تمارين التنفس والهضرة مع شي حد. إلا طال، شوف أخصائي. قسم المهام الكبيرة لخطوات صغيرة، خود استراحات، ونقص من الشاشة قبل النعاس. جرب تتنفس بشوية وخلي الزفير أطول من الشهيق شي دقايق.
+الفوبيا|خوف شديد وغير متناسب من حاجة أو موقف، بحال الأماكن العالية أو الحيوانات، وكيخلي الإنسان يتجنبها.|العلاج بالتعرض التدريجي مع مختص هو من أنجح الطرق. كتبدا بالموقف الأقل تخويفا، وتبقى فيه حتى ينقص الخوف، ومن بعد دوز للي من فوقو. التجنب كيزيد يقوي الخوف.
+الصدمة|أثر نفسي قوي لحدث مخيف أو مؤلم. تقدر تبان فيه كوابيس وذكريات مزعجة وتجنب.|علاجات بحال العلاج المعرفي السلوكي المركز على الصدمة و EMDR، مع مختص مدرب. الأمان والدعم هما الأولوية. ما تفرضش على راسك ولا على غيرك يعاود التفاصيل. إلا بقات الأعراض كثر من شهر، ضروري مختص.
+التعلق|رابطة عاطفية قوية، بحال رابطة الطفل بأمه. نوع التعلق ف الصغر يقدر يأثر على العلاقات من بعد.
+التعزيز|أي نتيجة كتزيد من احتمال تكرار السلوك، بحال المدح من بعد إنجاز الواجب.
+العقاب|أي نتيجة كتنقص من احتمال تكرار السلوك. العقاب القاسي عندو أضرار، والتعزيز غالبا أحسن.
+الإشراط الكلاسيكي|تعلم ربط مثير محايد بمثير كيعطي استجابة طبيعية. المثال المشهور هو كلاب بافلوف والجرس.
+التنافر المعرفي|انزعاج ملي كتتعارض أفكارنا مع أفعالنا، فكنحاولو نبدلو وحدة منهم أو نبررو.
+الانحياز التأكيدي|الميل للبحث على المعلومات اللي كتوافق رأينا وتجاهل اللي كتعارضو.
+الذكاء العاطفي|القدرة على فهم المشاعر ديالنا وديال الآخرين وتدبيرها بطريقة مزيانة.
+المرونة النفسية|القدرة على التأقلم والنهوض من بعد الصعوبات. كتتقوى بالدعم الاجتماعي وحل المشاكل.
+`;
+const q = document.getElementById("q");
+function fill(id, data, make) {
+  const rows = data.trim().split("\n").filter(l => l.includes(q.value.trim()));
+  document.getElementById(id).innerHTML =
+    rows.map(l => make(...l.split("|"))).join("") || "<p>ما لقينا والو.</p>";
 }
-q.addEventListener('input',render);render();
-document.getElementById('y').textContent=new Date().getFullYear();
+function show() {
+  fill("index", FIELDS, (t, d, s) => `<details><summary><b>${t}</b></summary><p>${d}</p><p class="muted">${s}</p></details>`);
+  fill("terms", TERMS, (t, d, c) => `<article><h3>${t}</h3><p>${d}</p>${c ? `<details><summary>كيفاش تعالج؟</summary><p>${c}</p></details>` : ""}</article>`);
+}
+q.addEventListener("input", show);
+show();
 </script>
 </body>
 </html>
